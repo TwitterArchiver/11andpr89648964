@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1757603703811371008",
+    "conversation_id": "2117658022931751139",
+    "created_at": "2026-11-04T17:07:11.000Z",
+    "display_text_range": [
+      15,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T18:07:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118027287866269945"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2085058089536163840",
+          "start": 0,
+          "username": "Dynamite_Pill"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118027287866269945",
+    "in_reply_to_user_id": "2085058089536163840",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117658022931751139",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Dynamite_Pill 刚被救回来…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1757603703811371008",
+        "conversation_id": "2117658022931751139",
+        "created_at": "2026-11-04T17:07:11.000Z",
+        "display_text_range": [
+          15,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T18:07:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118027287866269945"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2085058089536163840",
+              "start": 0,
+              "username": "Dynamite_Pill"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118027287866269945",
+        "in_reply_to_user_id": "2085058089536163840",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117658022931751139",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Dynamite_Pill 刚被救回来…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2085058089536163840",
+        "conversation_id": "2117658022931751139",
+        "created_at": "2026-11-03T16:39:51.000Z",
+        "display_text_range": [
+          0,
+          85
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T17:39:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117658022931751139"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117658022931751139",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 4121,
+          "like_count": 154,
+          "quote_count": 2,
+          "reply_count": 11,
+          "retweet_count": 22
+        },
+        "reply_settings": "everyone",
+        "text": "自杀潮。\n自杀潮。\n自杀潮。\n自杀潮。\n自杀潮。\n自杀潮。\n你们不要…不要离去…一定是办法的…一定是有办法的！\n明天就会发生那件很好的事情…只是累了…只是累了…需要休息…"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-14T03:12:45.000Z",
+        "description": "重度双相情感障碍患者 友跨 顺女 爱我请给我买普瑞巴林… 我爱普瑞\n别人追求OD的欣快，我只想要和你一直黏在一起。@Usexrfi🚪52纯绿",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 65,
+                "start": 57,
+                "username": "Usexrfi"
+              }
+            ]
+          }
+        },
+        "id": "1757603703811371008",
+        "is_identity_verified": false,
+        "location": "普瑞药效里",
+        "most_recent_tweet_id": "2118027287866269945",
+        "name": "11",
+        "pinned_tweet_id": "2116552874851516581",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1757603703811371008/1775933700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043146436347613185/S_9YQ-s3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2296,
+          "following_count": 1145,
+          "like_count": 224,
+          "listed_count": 1,
+          "media_count": 294,
+          "tweet_count": 2635
+        },
+        "url": "",
+        "username": "11andpr89648964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-05T17:40:22.000Z",
+        "description": "失败者（柠-chan）/这是我的日记本/给我点赞我会很开心！/互fo欢迎😚\n彼女@VictoriousDove9",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 56,
+                "start": 40,
+                "username": "VictoriousDove9"
+              }
+            ]
+          }
+        },
+        "id": "2085058089536163840",
+        "is_identity_verified": false,
+        "location": "神龛",
+        "most_recent_tweet_id": "2118021072700490168",
+        "name": "Dynamite_Pill",
+        "pinned_tweet_id": "2086107218362175644",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2085058089536163840/1785951892",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090457062434045952/7KtuowDe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 120,
+          "following_count": 72,
+          "like_count": 6119,
+          "listed_count": 0,
+          "media_count": 69,
+          "tweet_count": 2059
+        },
+        "url": "",
+        "username": "Dynamite_Pill",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1757603703811371008",
+    "conversation_id": "2127022448537436648",
+    "created_at": "2026-11-29T12:50:44.000Z",
+    "display_text_range": [
+      0,
+      91
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T13:50:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127022448537436648"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2126950457952403456",
+          "start": 3,
+          "username": "shorrle"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127022448537436648",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126987982024659264",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @shorrle: 辞魁月2.0 同时也是避难所\n除了反鉴证没什么雷点\n忠于金木研/神代利世/黎明杀机/幽灵行者/赛博朋克2077\n\n「See you in the fog.」"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1757603703811371008",
+        "conversation_id": "2127022448537436648",
+        "created_at": "2026-11-29T12:50:44.000Z",
+        "display_text_range": [
+          0,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T13:50:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127022448537436648"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2126950457952403456",
+              "start": 3,
+              "username": "shorrle"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127022448537436648",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126987982024659264",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @shorrle: 辞魁月2.0 同时也是避难所\n除了反鉴证没什么雷点\n忠于金木研/神代利世/黎明杀机/幽灵行者/赛博朋克2077\n\n「See you in the fog.」"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2126950457952403456",
+        "conversation_id": "2126987982024659264",
+        "created_at": "2026-11-29T10:33:47.000Z",
+        "display_text_range": [
+          0,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T11:33:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126987982024659264"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126987982024659264",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 14,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "辞魁月2.0 同时也是避难所\n除了反鉴证没什么雷点\n忠于金木研/神代利世/黎明杀机/幽灵行者/赛博朋克2077\n\n「See you in the fog.」"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-14T03:12:45.000Z",
+        "description": "重度双相情感障碍患者 友跨 双性恋 爱我请给我买普瑞巴林… 我爱普瑞\n别人追求OD的欣快，我只想要和你一直黏在一起。@Usexrfi🚪52纯绿",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 66,
+                "start": 58,
+                "username": "Usexrfi"
+              }
+            ]
+          }
+        },
+        "id": "1757603703811371008",
+        "is_identity_verified": false,
+        "location": "普瑞药效里",
+        "most_recent_tweet_id": "2127022457467113940",
+        "name": "11",
+        "pinned_tweet_id": "2109275809949392909",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1757603703811371008/1775933700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043146436347613185/S_9YQ-s3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2420,
+          "following_count": 1185,
+          "like_count": 253,
+          "listed_count": 3,
+          "media_count": 299,
+          "tweet_count": 2797
+        },
+        "url": "",
+        "username": "11andpr89648964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-29T08:05:48.000Z",
+        "description": "隐蔽庇护所",
+        "id": "2126950457952403456",
+        "is_identity_verified": false,
+        "location": "Berlin, Germany",
+        "most_recent_tweet_id": "2127000285969371377",
+        "name": "虚幻月",
+        "pinned_tweet_id": "2126987982024659264",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2126950457952403456/1795945979",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126977664275881984/mgWRUwIi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4,
+          "following_count": 36,
+          "like_count": 4,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 4
+        },
+        "url": "",
+        "username": "shorrle",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

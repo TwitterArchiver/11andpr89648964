@@ -1,0 +1,192 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114148472152793088",
+        "3_2114148472152788992"
+      ]
+    },
+    "author_id": "1757603703811371008",
+    "conversation_id": "2114148483901145157",
+    "created_at": "2026-10-25T00:14:12.000Z",
+    "display_text_range": [
+      0,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T01:14:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114148483901145157"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/oA4BPZNBXX",
+          "end": 37,
+          "expanded_url": "https://x.com/11andpr89648964/status/2114148483901145157/photo/1",
+          "media_key": "3_2114148472152793088",
+          "start": 14,
+          "url": "https://t.co/oA4BPZNBXX"
+        },
+        {
+          "display_url": "pic.x.com/oA4BPZNBXX",
+          "end": 37,
+          "expanded_url": "https://x.com/11andpr89648964/status/2114148483901145157/photo/1",
+          "media_key": "3_2114148472152788992",
+          "start": 14,
+          "url": "https://t.co/oA4BPZNBXX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114148483901145157",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2114148472152793088"
+      },
+      {
+        "media_key": "3_2114148472152788992"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "碰上药物前and碰上药物后 https://t.co/oA4BPZNBXX"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2114148472152793088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVb21Y0aIAAmc4f.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2114148472152788992",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVb21Y0aEAAj74T.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114148472152793088",
+            "3_2114148472152788992"
+          ]
+        },
+        "author_id": "1757603703811371008",
+        "conversation_id": "2114148483901145157",
+        "created_at": "2026-10-25T00:14:12.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T01:14:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114148483901145157"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/oA4BPZNBXX",
+              "end": 37,
+              "expanded_url": "https://x.com/11andpr89648964/status/2114148483901145157/photo/1",
+              "media_key": "3_2114148472152793088",
+              "start": 14,
+              "url": "https://t.co/oA4BPZNBXX"
+            },
+            {
+              "display_url": "pic.x.com/oA4BPZNBXX",
+              "end": 37,
+              "expanded_url": "https://x.com/11andpr89648964/status/2114148483901145157/photo/1",
+              "media_key": "3_2114148472152788992",
+              "start": 14,
+              "url": "https://t.co/oA4BPZNBXX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114148483901145157",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114148472152793088"
+          },
+          {
+            "media_key": "3_2114148472152788992"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "碰上药物前and碰上药物后 https://t.co/oA4BPZNBXX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-14T03:12:45.000Z",
+        "description": "重度双相情感障碍患者 友跨 顺女 爱我请给我买普瑞巴林… 我爱普瑞 普瑞爱我 最喜欢的动物是小鸡𖤐HAIL SATAN.666𖤐 🚪52纯绿",
+        "id": "1757603703811371008",
+        "is_identity_verified": false,
+        "location": "普瑞药效里",
+        "most_recent_tweet_id": "2114148483901145157",
+        "name": "11",
+        "pinned_tweet_id": "2102396462864937268",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1757603703811371008/1775933700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043146436347613185/S_9YQ-s3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2136,
+          "following_count": 1042,
+          "like_count": 214,
+          "listed_count": 1,
+          "media_count": 276,
+          "tweet_count": 2475
+        },
+        "url": "",
+        "username": "11andpr89648964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

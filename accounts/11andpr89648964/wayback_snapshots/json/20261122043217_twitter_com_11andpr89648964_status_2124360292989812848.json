@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1757603703811371008",
+    "conversation_id": "2123817221797622027",
+    "created_at": "2026-11-22T04:32:17.000Z",
+    "display_text_range": [
+      35,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T05:32:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124360292989812848"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2015918545885134849",
+          "start": 0,
+          "username": "Brook1441413sh"
+        },
+        {
+          "end": 24,
+          "id": "1899779978579034112",
+          "start": 16,
+          "username": "hnw1770"
+        },
+        {
+          "end": 34,
+          "id": "1523238271819476993",
+          "start": 25,
+          "username": "EEquq666"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124360292989812848",
+    "in_reply_to_user_id": "2015918545885134849",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124359727526387743",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Brook1441413sh @hnw1770 @EEquq666 炫风111说的对"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1757603703811371008",
+        "conversation_id": "2123817221797622027",
+        "created_at": "2026-11-22T04:32:17.000Z",
+        "display_text_range": [
+          35,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T05:32:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124360292989812848"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2015918545885134849",
+              "start": 0,
+              "username": "Brook1441413sh"
+            },
+            {
+              "end": 24,
+              "id": "1899779978579034112",
+              "start": 16,
+              "username": "hnw1770"
+            },
+            {
+              "end": 34,
+              "id": "1523238271819476993",
+              "start": 25,
+              "username": "EEquq666"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124360292989812848",
+        "in_reply_to_user_id": "2015918545885134849",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124359727526387743",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Brook1441413sh @hnw1770 @EEquq666 炫风111说的对"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2015918545885134849",
+        "conversation_id": "2123817221797622027",
+        "created_at": "2026-11-22T04:30:02.000Z",
+        "display_text_range": [
+          19,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T05:30:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124359727526387743"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1899779978579034112",
+              "start": 0,
+              "username": "hnw1770"
+            },
+            {
+              "end": 18,
+              "id": "1523238271819476993",
+              "start": 9,
+              "username": "EEquq666"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124359727526387743",
+        "in_reply_to_user_id": "1899779978579034112",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124350733122523275",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hnw1770 @EEquq666 小哥哥你的话毫无攻击力好吧 你这么想被流浪汉轮奸我找十个大吊流浪汉来操你好吧"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-14T03:12:45.000Z",
+        "description": "重度双相情感障碍患者 友跨 双性恋 爱我请给我买普瑞巴林… 我爱普瑞\n别人追求OD的欣快，我只想要和你一直黏在一起。@Usexrfi🚪52纯绿",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 66,
+                "start": 58,
+                "username": "Usexrfi"
+              }
+            ]
+          }
+        },
+        "id": "1757603703811371008",
+        "is_identity_verified": false,
+        "location": "普瑞药效里",
+        "most_recent_tweet_id": "2124360292989812848",
+        "name": "11",
+        "pinned_tweet_id": "2116552874851516581",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1757603703811371008/1775933700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043146436347613185/S_9YQ-s3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2413,
+          "following_count": 1180,
+          "like_count": 246,
+          "listed_count": 3,
+          "media_count": 296,
+          "tweet_count": 2746
+        },
+        "url": "",
+        "username": "11andpr89648964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-26T22:43:46.000Z",
+        "description": "戒色中。纯胡言乱语请不要在意别骂我我很脆弱很无助。这是一个美好的世界🌎",
+        "id": "2015918545885134849",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124360059971096835",
+        "name": "炫风111",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028341933152849921/oZe7b-l-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 11,
+          "like_count": 101,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 12
+        },
+        "url": "",
+        "username": "Brook1441413sh",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-12T11:10:36.000Z",
+        "description": "",
+        "id": "1899779978579034112",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124357656093864136",
+        "name": "hnw1770",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1977196600494854144/zC2nvarG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 142,
+          "like_count": 30,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 93
+        },
+        "url": "",
+        "username": "hnw1770",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-08T09:48:16.000Z",
+        "description": "骂我的都是我的奴隶",
+        "id": "1523238271819476993",
+        "is_identity_verified": false,
+        "location": "Hubei",
+        "most_recent_tweet_id": "2124353943530799317",
+        "name": "你们的母亲",
+        "pinned_tweet_id": "1707769124104106345",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1523238271819476993/1718693416",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1996966891819278336/CpE5SFUK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 332,
+          "following_count": 22,
+          "like_count": 275,
+          "listed_count": 3,
+          "media_count": 2,
+          "tweet_count": 290
+        },
+        "url": "",
+        "username": "EEquq666",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

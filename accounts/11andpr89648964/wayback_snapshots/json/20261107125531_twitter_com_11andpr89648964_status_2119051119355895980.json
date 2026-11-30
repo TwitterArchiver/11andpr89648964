@@ -1,0 +1,191 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1757603703811371008",
+    "conversation_id": "2119051119355895980",
+    "created_at": "2026-11-07T12:55:31.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T13:55:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119051119355895980"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/11andpr8964896…",
+          "end": 72,
+          "expanded_url": "https://twitter.com/11andpr89648964/status/2119050397214261566",
+          "start": 49,
+          "url": "https://t.co/CRxK09L4my"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119051119355895980",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119050397214261566",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "当时的我一个月零花钱只有300块 除了门哥没人给我买我喜欢的小裙子 就连紫餐我都舍不得买碘伏消毒 https://t.co/CRxK09L4my"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1757603703811371008",
+        "conversation_id": "2119051119355895980",
+        "created_at": "2026-11-07T12:55:31.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T13:55:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119051119355895980"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/11andpr8964896…",
+              "end": 72,
+              "expanded_url": "https://twitter.com/11andpr89648964/status/2119050397214261566",
+              "start": 49,
+              "url": "https://t.co/CRxK09L4my"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119051119355895980",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119050397214261566",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "当时的我一个月零花钱只有300块 除了门哥没人给我买我喜欢的小裙子 就连紫餐我都舍不得买碘伏消毒 https://t.co/CRxK09L4my"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1757603703811371008",
+        "conversation_id": "2119050397214261566",
+        "created_at": "2026-11-07T12:52:39.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T13:52:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119050397214261566"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119050397214261566",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "妈妈  你知不知道当时23年你之前眼睛眨都不眨给我老舅家的孩子也就是我表哥五百块钱零花钱的时候 你15岁的女儿在推特上当福利姬赚钱啊"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-14T03:12:45.000Z",
+        "description": "重度双相情感障碍患者 友跨 双性恋 爱我请给我买普瑞巴林… 我爱普瑞\n别人追求OD的欣快，我只想要和你一直黏在一起。@Usexrfi🚪52纯绿",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 66,
+                "start": 58,
+                "username": "Usexrfi"
+              }
+            ]
+          }
+        },
+        "id": "1757603703811371008",
+        "is_identity_verified": false,
+        "location": "普瑞药效里",
+        "most_recent_tweet_id": "2119051119355895980",
+        "name": "11",
+        "pinned_tweet_id": "2116552874851516581",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1757603703811371008/1775933700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043146436347613185/S_9YQ-s3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2304,
+          "following_count": 1151,
+          "like_count": 225,
+          "listed_count": 1,
+          "media_count": 294,
+          "tweet_count": 2656
+        },
+        "url": "",
+        "username": "11andpr89648964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

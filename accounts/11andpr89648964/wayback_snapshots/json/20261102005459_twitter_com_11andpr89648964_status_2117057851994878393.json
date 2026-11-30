@@ -1,0 +1,256 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1757603703811371008",
+    "conversation_id": "2116938629239255055",
+    "created_at": "2026-11-02T00:54:59.000Z",
+    "display_text_range": [
+      10,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T01:54:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117057851994878393"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2065909905589153792",
+          "start": 0,
+          "username": "1003_Ado"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117057851994878393",
+    "in_reply_to_user_id": "2065909905589153792",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116979981612159181",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@1003_Ado 缺氧外太空的一件可以去搜搜"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1757603703811371008",
+        "conversation_id": "2116938629239255055",
+        "created_at": "2026-11-02T00:54:59.000Z",
+        "display_text_range": [
+          10,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T01:54:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117057851994878393"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2065909905589153792",
+              "start": 0,
+              "username": "1003_Ado"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117057851994878393",
+        "in_reply_to_user_id": "2065909905589153792",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116979981612159181",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@1003_Ado 缺氧外太空的一件可以去搜搜"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2065909905589153792",
+        "conversation_id": "2116938629239255055",
+        "created_at": "2026-11-01T19:45:33.000Z",
+        "display_text_range": [
+          17,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T20:45:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116979981612159181"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1757603703811371008",
+              "start": 0,
+              "username": "11andpr89648964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116979981612159181",
+        "in_reply_to_user_id": "1757603703811371008",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 32,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116938629239255055",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@11andpr89648964 打扰一下。请问这是哪件衣服？看起来很可爱"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-14T03:12:45.000Z",
+        "description": "重度双相情感障碍患者 友跨 顺女 爱我请给我买普瑞巴林… 我爱普瑞\n别人追求OD的欣快，我只想要和你一直黏在一起。@Usexrfi🚪52纯绿",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 65,
+                "start": 57,
+                "username": "Usexrfi"
+              }
+            ]
+          }
+        },
+        "id": "1757603703811371008",
+        "is_identity_verified": false,
+        "location": "普瑞药效里",
+        "most_recent_tweet_id": "2117057851994878393",
+        "name": "11",
+        "pinned_tweet_id": "2116552874851516581",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1757603703811371008/1775933700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043146436347613185/S_9YQ-s3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2260,
+          "following_count": 1103,
+          "like_count": 222,
+          "listed_count": 1,
+          "media_count": 291,
+          "tweet_count": 2579
+        },
+        "url": "",
+        "username": "11andpr89648964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-13T21:33:55.000Z",
+        "description": "Ado あいす 輪廻ねる\n #地雷系女子#オタク#レズ\n#うつ病 #不安障害#OD#自傷\n#不登校  最高の友達@yucha023",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 32,
+                "start": 28,
+                "tag": "うつ病"
+              },
+              {
+                "end": 49,
+                "start": 45,
+                "tag": "不登校"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 65,
+                "start": 56,
+                "username": "yucha023"
+              }
+            ]
+          }
+        },
+        "id": "2065909905589153792",
+        "is_identity_verified": false,
+        "location": "日本",
+        "most_recent_tweet_id": "2116983696653988061",
+        "name": "ミヤ",
+        "pinned_tweet_id": "2112878529490878697",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2065909905589153792/1791277820",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105092358849314816/d-FyOYPI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27,
+          "following_count": 20,
+          "like_count": 181,
+          "listed_count": 0,
+          "media_count": 44,
+          "tweet_count": 359
+        },
+        "url": "",
+        "username": "1003_Ado",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1757603703811371008",
+    "conversation_id": "2119275532860977398",
+    "created_at": "2026-11-08T04:42:09.000Z",
+    "display_text_range": [
+      17,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T05:42:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119289346348216440"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1684232422781747207",
+          "start": 0,
+          "username": "Chuziha38126578"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119289346348216440",
+    "in_reply_to_user_id": "1684232422781747207",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119289139971703136",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Chuziha38126578 我现在就蹲抽象单子 比如说一边打一边唱猪猪侠的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1757603703811371008",
+        "conversation_id": "2119275532860977398",
+        "created_at": "2026-11-08T04:42:09.000Z",
+        "display_text_range": [
+          17,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T05:42:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119289346348216440"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1684232422781747207",
+              "start": 0,
+              "username": "Chuziha38126578"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119289346348216440",
+        "in_reply_to_user_id": "1684232422781747207",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119289139971703136",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Chuziha38126578 我现在就蹲抽象单子 比如说一边打一边唱猪猪侠的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1684232422781747207",
+        "conversation_id": "2119275532860977398",
+        "created_at": "2026-11-08T04:41:20.000Z",
+        "display_text_range": [
+          17,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T05:41:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119289139971703136"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1757603703811371008",
+              "start": 0,
+              "username": "11andpr89648964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119289139971703136",
+        "in_reply_to_user_id": "1757603703811371008",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119275532860977398",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@11andpr89648964 感觉现在陪玩也不好做 要声音甜要情绪价值 我这声音做陪玩还要买个变声期 哭"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-14T03:12:45.000Z",
+        "description": "重度双相情感障碍患者 友跨 双性恋 爱我请给我买普瑞巴林… 我爱普瑞\n别人追求OD的欣快，我只想要和你一直黏在一起。@Usexrfi🚪52纯绿",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 66,
+                "start": 58,
+                "username": "Usexrfi"
+              }
+            ]
+          }
+        },
+        "id": "1757603703811371008",
+        "is_identity_verified": false,
+        "location": "普瑞药效里",
+        "most_recent_tweet_id": "2119289346348216440",
+        "name": "11",
+        "pinned_tweet_id": "2116552874851516581",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1757603703811371008/1775933700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043146436347613185/S_9YQ-s3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2358,
+          "following_count": 1152,
+          "like_count": 225,
+          "listed_count": 1,
+          "media_count": 291,
+          "tweet_count": 2658
+        },
+        "url": "",
+        "username": "11andpr89648964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-26T16:01:59.000Z",
+        "description": "交友请私信｜喜欢我的唯一标准就是打钱",
+        "id": "1684232422781747207",
+        "is_identity_verified": false,
+        "location": "0.1km",
+        "most_recent_tweet_id": "2119289177020014860",
+        "name": "稳稳的幸福",
+        "pinned_tweet_id": "1930923177091428617",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684232422781747207/1768395279",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2011421652081336320/Jko5-Ly5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 43,
+          "following_count": 214,
+          "like_count": 2886,
+          "listed_count": 0,
+          "media_count": 45,
+          "tweet_count": 1370
+        },
+        "url": "",
+        "username": "Chuziha38126578",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1757603703811371008",
+    "conversation_id": "2119050397214261566",
+    "created_at": "2026-11-08T03:33:45.000Z",
+    "display_text_range": [
+      16,
+      78
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T04:33:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119272135084658767"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1837087195917590529",
+          "start": 0,
+          "username": "y6703109067045"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119272135084658767",
+    "in_reply_to_user_id": "1837087195917590529",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119269954851938616",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@y6703109067045 我现在也没有在做了啊 因为我明白向下的自由不是自由是堕落 现在我出去打小时工赚钱我觉得比那样赚钱好 而且不会给别的女生拉后腿"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1757603703811371008",
+        "conversation_id": "2119050397214261566",
+        "created_at": "2026-11-08T03:33:45.000Z",
+        "display_text_range": [
+          16,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T04:33:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119272135084658767"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1837087195917590529",
+              "start": 0,
+              "username": "y6703109067045"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119272135084658767",
+        "in_reply_to_user_id": "1837087195917590529",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119269954851938616",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@y6703109067045 我现在也没有在做了啊 因为我明白向下的自由不是自由是堕落 现在我出去打小时工赚钱我觉得比那样赚钱好 而且不会给别的女生拉后腿"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1837087195917590529",
+        "conversation_id": "2119050397214261566",
+        "created_at": "2026-11-08T03:25:06.000Z",
+        "display_text_range": [
+          17,
+          104
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T04:25:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119269954851938616"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1757603703811371008",
+              "start": 0,
+              "username": "11andpr89648964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119269954851938616",
+        "in_reply_to_user_id": "1757603703811371008",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 273,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119050397214261566",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@11andpr89648964 这不挺好的嘛？给你💰也只会拿去od。给表哥，人家还能念着点你妈妈的好。哪怕是od妹，一样有没钱了去奶茶店打工，去网上搞兼职而不是做福利姬的。好吃懒做的人迟早下海。理由还一堆😅"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-14T03:12:45.000Z",
+        "description": "重度双相情感障碍患者 友跨 双性恋 爱我请给我买普瑞巴林… 我爱普瑞\n别人追求OD的欣快，我只想要和你一直黏在一起。@Usexrfi🚪52纯绿",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 66,
+                "start": 58,
+                "username": "Usexrfi"
+              }
+            ]
+          }
+        },
+        "id": "1757603703811371008",
+        "is_identity_verified": false,
+        "location": "普瑞药效里",
+        "most_recent_tweet_id": "2119272135084658767",
+        "name": "11",
+        "pinned_tweet_id": "2116552874851516581",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1757603703811371008/1775933700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043146436347613185/S_9YQ-s3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2356,
+          "following_count": 1153,
+          "like_count": 225,
+          "listed_count": 1,
+          "media_count": 294,
+          "tweet_count": 2657
+        },
+        "url": "",
+        "username": "11andpr89648964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-20T11:11:50.000Z",
+        "description": "……",
+        "id": "1837087195917590529",
+        "is_identity_verified": false,
+        "location": "武汉打流的",
+        "most_recent_tweet_id": "2119269954851938616",
+        "name": "ysk，我想还钱给你",
+        "pinned_tweet_id": "2012393882714292610",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1837087195917590529/1772284092",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2027732494880227328/hDUdREMj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27,
+          "following_count": 18,
+          "like_count": 481,
+          "listed_count": 1,
+          "media_count": 25,
+          "tweet_count": 467
+        },
+        "url": "",
+        "username": "y6703109067045",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

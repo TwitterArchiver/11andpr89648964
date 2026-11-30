@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1757603703811371008",
+    "conversation_id": "2121896137707962568",
+    "created_at": "2026-11-16T04:40:35.000Z",
+    "display_text_range": [
+      15,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T05:40:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122188053875949622"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2098823008022671360",
+          "start": 0,
+          "username": "DearDoll_Love"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122188053875949622",
+    "in_reply_to_user_id": "2098823008022671360",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122171613101924726",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@DearDoll_Love 喜欢你哦"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1757603703811371008",
+        "conversation_id": "2121896137707962568",
+        "created_at": "2026-11-16T04:40:35.000Z",
+        "display_text_range": [
+          15,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T05:40:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122188053875949622"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2098823008022671360",
+              "start": 0,
+              "username": "DearDoll_Love"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122188053875949622",
+        "in_reply_to_user_id": "2098823008022671360",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122171613101924726",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@DearDoll_Love 喜欢你哦"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2098823008022671360",
+        "conversation_id": "2121896137707962568",
+        "created_at": "2026-11-16T03:35:15.000Z",
+        "display_text_range": [
+          17,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T04:35:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122171613101924726"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1757603703811371008",
+              "start": 0,
+              "username": "11andpr89648964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122171613101924726",
+        "in_reply_to_user_id": "1757603703811371008",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 70,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121896137707962568",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@11andpr89648964 我也喜欢你哦 很喜欢哦！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-14T03:12:45.000Z",
+        "description": "重度双相情感障碍患者 友跨 双性恋 爱我请给我买普瑞巴林… 我爱普瑞\n别人追求OD的欣快，我只想要和你一直黏在一起。@Usexrfi🚪52纯绿",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 66,
+                "start": 58,
+                "username": "Usexrfi"
+              }
+            ]
+          }
+        },
+        "id": "1757603703811371008",
+        "is_identity_verified": false,
+        "location": "普瑞药效里",
+        "most_recent_tweet_id": "2122188053875949622",
+        "name": "11",
+        "pinned_tweet_id": "2116552874851516581",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1757603703811371008/1775933700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043146436347613185/S_9YQ-s3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2412,
+          "following_count": 1175,
+          "like_count": 232,
+          "listed_count": 3,
+          "media_count": 295,
+          "tweet_count": 2701
+        },
+        "url": "",
+        "username": "11andpr89648964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-12T17:16:59.000Z",
+        "description": "原来我们都如此可爱的存在着\n严格遵守X规则 我是真人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "FreeXOvO.t.me",
+                "end": 23,
+                "expanded_url": "http://FreeXOvO.t.me",
+                "start": 0,
+                "url": "https://t.co/zil6ucftLz"
+              }
+            ]
+          }
+        },
+        "id": "2098823008022671360",
+        "is_identity_verified": false,
+        "location": "你心里",
+        "most_recent_tweet_id": "2122187175785836812",
+        "name": "FreeX",
+        "pinned_tweet_id": "2117152695362654585",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2098823008022671360/1791781029",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122160058452873216/Yrypfmvt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26523,
+          "following_count": 0,
+          "like_count": 2584,
+          "listed_count": 15,
+          "media_count": 174,
+          "tweet_count": 1065
+        },
+        "url": "https://t.co/zil6ucftLz",
+        "username": "DearDoll_Love",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

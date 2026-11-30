@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1757603703811371008",
+    "conversation_id": "2121896137707962568",
+    "created_at": "2026-11-16T04:14:13.000Z",
+    "display_text_range": [
+      17,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T05:14:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122181420831666324"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2120651936261410816",
+          "start": 0,
+          "username": "miukirishimaxcn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122181420831666324",
+    "in_reply_to_user_id": "2120651936261410816",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122130103593558338",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@miukirishimaxcn 我也不知道 莫名其妙的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1757603703811371008",
+        "conversation_id": "2121896137707962568",
+        "created_at": "2026-11-16T04:14:13.000Z",
+        "display_text_range": [
+          17,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T05:14:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122181420831666324"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2120651936261410816",
+              "start": 0,
+              "username": "miukirishimaxcn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122181420831666324",
+        "in_reply_to_user_id": "2120651936261410816",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122130103593558338",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@miukirishimaxcn 我也不知道 莫名其妙的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2120651936261410816",
+        "conversation_id": "2121896137707962568",
+        "created_at": "2026-11-16T00:50:18.000Z",
+        "display_text_range": [
+          17,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T01:50:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122130103593558338"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1757603703811371008",
+              "start": 0,
+              "username": "11andpr89648964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122130103593558338",
+        "in_reply_to_user_id": "1757603703811371008",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121896137707962568",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@11andpr89648964 评论区怎么这么多死老妈的人 毫无原因的攻击他人"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-14T03:12:45.000Z",
+        "description": "重度双相情感障碍患者 友跨 双性恋 爱我请给我买普瑞巴林… 我爱普瑞\n别人追求OD的欣快，我只想要和你一直黏在一起。@Usexrfi🚪52纯绿",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 66,
+                "start": 58,
+                "username": "Usexrfi"
+              }
+            ]
+          }
+        },
+        "id": "1757603703811371008",
+        "is_identity_verified": false,
+        "location": "普瑞药效里",
+        "most_recent_tweet_id": "2122181420831666324",
+        "name": "11",
+        "pinned_tweet_id": "2116552874851516581",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1757603703811371008/1775933700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043146436347613185/S_9YQ-s3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2411,
+          "following_count": 1175,
+          "like_count": 232,
+          "listed_count": 3,
+          "media_count": 295,
+          "tweet_count": 2698
+        },
+        "url": "",
+        "username": "11andpr89648964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-11T22:58:23.000Z",
+        "description": "一个安静记录生活的地方。\n不开展私信交流，也不接受好友申请。\n请把这里当作一本公开的生活相册。",
+        "id": "2120651936261410816",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122130103593558338",
+        "name": "雾岛眠",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2120651936261410816/1794621688",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121423187514949632/Aay2A9sa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8,
+          "following_count": 59,
+          "like_count": 36,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 26
+        },
+        "url": "",
+        "username": "miukirishimaxcn",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1757603703811371008",
+    "conversation_id": "2114970268032762229",
+    "created_at": "2026-10-29T00:41:45.000Z",
+    "display_text_range": [
+      13,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T01:41:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115604970653516205"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1841019909041766401",
+          "start": 0,
+          "username": "qi_shui4861"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115604970653516205",
+    "in_reply_to_user_id": "1841019909041766401",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115201684045783552",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@qi_shui4861 我是傻逼"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 928,
+        "media_key": "3_2115201677028646912",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVq0t-uaYAAbLJF.jpg",
+        "width": 1259
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1757603703811371008",
+        "conversation_id": "2114970268032762229",
+        "created_at": "2026-10-29T00:41:45.000Z",
+        "display_text_range": [
+          13,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T01:41:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115604970653516205"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1841019909041766401",
+              "start": 0,
+              "username": "qi_shui4861"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115604970653516205",
+        "in_reply_to_user_id": "1841019909041766401",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115201684045783552",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@qi_shui4861 我是傻逼"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115201677028646912"
+          ]
+        },
+        "author_id": "1841019909041766401",
+        "conversation_id": "2114970268032762229",
+        "created_at": "2026-10-27T21:59:14.000Z",
+        "display_text_range": [
+          17,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T22:59:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115201684045783552"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1757603703811371008",
+              "start": 0,
+              "username": "11andpr89648964"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/OEyfl0FVqK",
+              "end": 59,
+              "expanded_url": "https://x.com/qi_shui4861/status/2115201684045783552/photo/1",
+              "media_key": "3_2115201677028646912",
+              "start": 36,
+              "url": "https://t.co/OEyfl0FVqK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115201684045783552",
+        "in_reply_to_user_id": "1757603703811371008",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115201677028646912"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 14,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114970268032762229",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@11andpr89648964 您好！请问您还在药效中吗？请帮帮我！ https://t.co/OEyfl0FVqK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-14T03:12:45.000Z",
+        "description": "重度双相情感障碍患者 友跨 顺女 爱我请给我买普瑞巴林… 我爱普瑞 普瑞爱我 最喜欢的动物是小鸡𖤐HAIL SATAN.666𖤐 🚪52纯绿",
+        "id": "1757603703811371008",
+        "is_identity_verified": false,
+        "location": "普瑞药效里",
+        "most_recent_tweet_id": "2115604970653516205",
+        "name": "11",
+        "pinned_tweet_id": "2102396462864937268",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1757603703811371008/1775933700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043146436347613185/S_9YQ-s3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2234,
+          "following_count": 1089,
+          "like_count": 215,
+          "listed_count": 1,
+          "media_count": 282,
+          "tweet_count": 2519
+        },
+        "url": "",
+        "username": "11andpr89648964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-01T07:39:08.000Z",
+        "description": "如果我的评论伤害到你了，那么请给我私信说明情况，我会向你道歉的",
+        "id": "1841019909041766401",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115603587598577877",
+        "name": "闪耀迪迦",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1875522939950706688/hAl6h67I_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 34,
+          "following_count": 374,
+          "like_count": 90,
+          "listed_count": 0,
+          "media_count": 40,
+          "tweet_count": 409
+        },
+        "url": "",
+        "username": "qi_shui4861",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2114741284497965056"
+      ]
+    },
+    "author_id": "1757603703811371008",
+    "conversation_id": "2114741368723734729",
+    "created_at": "2026-10-26T15:30:06.000Z",
+    "display_text_range": [
+      0,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T16:30:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114741368723734729"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/BykvY9uKmQ",
+          "end": 35,
+          "expanded_url": "https://x.com/11andpr89648964/status/2114741368723734729/video/1",
+          "media_key": "13_2114741284497965056",
+          "start": 12,
+          "url": "https://t.co/BykvY9uKmQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114741368723734729",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2114741284497965056"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "舌钉and玉米味电子烟 https://t.co/BykvY9uKmQ"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 20938,
+        "height": 1280,
+        "media_key": "13_2114741284497965056",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2114741284497965056/img/CwzJnm01G69TEK0v.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114741284497965056/vid/avc1/320x568/CMCBRi0Co_xZj5uq.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114741284497965056/vid/avc1/480x852/7xyU42p2KRC0RE1f.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114741284497965056/vid/avc1/720x1280/KRKT36Hm3ZTCAsUw.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2114741284497965056/pl/D4_e-l2OvYwCpz6d.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2114741284497965056"
+          ]
+        },
+        "author_id": "1757603703811371008",
+        "conversation_id": "2114741368723734729",
+        "created_at": "2026-10-26T15:30:06.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T16:30:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114741368723734729"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BykvY9uKmQ",
+              "end": 35,
+              "expanded_url": "https://x.com/11andpr89648964/status/2114741368723734729/video/1",
+              "media_key": "13_2114741284497965056",
+              "start": 12,
+              "url": "https://t.co/BykvY9uKmQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114741368723734729",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2114741284497965056"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "舌钉and玉米味电子烟 https://t.co/BykvY9uKmQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-14T03:12:45.000Z",
+        "description": "重度双相情感障碍患者 友跨 顺女 爱我请给我买普瑞巴林… 我爱普瑞 普瑞爱我 最喜欢的动物是小鸡𖤐HAIL SATAN.666𖤐 🚪52纯绿",
+        "id": "1757603703811371008",
+        "is_identity_verified": false,
+        "location": "普瑞药效里",
+        "most_recent_tweet_id": "2114741368723734729",
+        "name": "11",
+        "pinned_tweet_id": "2102396462864937268",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1757603703811371008/1775933700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043146436347613185/S_9YQ-s3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2157,
+          "following_count": 1044,
+          "like_count": 215,
+          "listed_count": 1,
+          "media_count": 281,
+          "tweet_count": 2493
+        },
+        "url": "",
+        "username": "11andpr89648964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

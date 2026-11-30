@@ -1,0 +1,355 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1757603703811371008",
+    "conversation_id": "2123441587334344720",
+    "created_at": "2026-11-19T23:52:55.000Z",
+    "display_text_range": [
+      15,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T00:52:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123565212804804704"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2114618678717415424",
+          "start": 0,
+          "username": "ayanamiloveea"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123565212804804704",
+    "in_reply_to_user_id": "2114618678717415424",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123441587334344720",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ayanamiloveea 蹲蹲 然后可以互fo吗宝宝？"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2123441573379919872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXf63EqbUAAIy90.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1554,
+        "media_key": "3_2123441573375733760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXf63EpbcAACeEw.jpg",
+        "width": 1170
+      },
+      {
+        "height": 1918,
+        "media_key": "3_2123441573329567744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXf63EebAAARwlb.jpg",
+        "width": 1182
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2123441573375737856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXf63EpbgAASyaQ.jpg",
+        "width": 1542
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1757603703811371008",
+        "conversation_id": "2123441587334344720",
+        "created_at": "2026-11-19T23:52:55.000Z",
+        "display_text_range": [
+          15,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T00:52:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123565212804804704"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2114618678717415424",
+              "start": 0,
+              "username": "ayanamiloveea"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123565212804804704",
+        "in_reply_to_user_id": "2114618678717415424",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123441587334344720",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ayanamiloveea 蹲蹲 然后可以互fo吗宝宝？"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123441573379919872",
+            "3_2123441573375733760",
+            "3_2123441573329567744",
+            "3_2123441573375737856"
+          ]
+        },
+        "author_id": "2114618678717415424",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2123441587334344720",
+        "created_at": "2026-11-19T15:41:40.000Z",
+        "display_text_range": [
+          0,
+          100
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T16:41:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123441587334344720"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UO4jRjcdv0",
+              "end": 124,
+              "expanded_url": "https://x.com/ayanamiloveea/status/2123441587334344720/photo/1",
+              "media_key": "3_2123441573379919872",
+              "start": 101,
+              "url": "https://t.co/UO4jRjcdv0"
+            },
+            {
+              "display_url": "pic.x.com/UO4jRjcdv0",
+              "end": 124,
+              "expanded_url": "https://x.com/ayanamiloveea/status/2123441587334344720/photo/2",
+              "media_key": "3_2123441573375733760",
+              "start": 101,
+              "url": "https://t.co/UO4jRjcdv0"
+            },
+            {
+              "display_url": "pic.x.com/UO4jRjcdv0",
+              "end": 124,
+              "expanded_url": "https://x.com/ayanamiloveea/status/2123441587334344720/photo/3",
+              "media_key": "3_2123441573329567744",
+              "start": 101,
+              "url": "https://t.co/UO4jRjcdv0"
+            },
+            {
+              "display_url": "pic.x.com/UO4jRjcdv0",
+              "end": 124,
+              "expanded_url": "https://x.com/ayanamiloveea/status/2123441587334344720/photo/4",
+              "media_key": "3_2123441573375737856",
+              "start": 101,
+              "url": "https://t.co/UO4jRjcdv0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123441587334344720",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123441573379919872"
+          },
+          {
+            "media_key": "3_2123441573375733760"
+          },
+          {
+            "media_key": "3_2123441573329567744"
+          },
+          {
+            "media_key": "3_2123441573375737856"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 860,
+          "like_count": 25,
+          "quote_count": 0,
+          "reply_count": 18,
+          "retweet_count": 18
+        },
+        "reply_settings": "everyone",
+        "text": "【转抽】fys2t小提琴曲（pr80+ym+其他解离剂混合物）\n=电子苹果 寻找同类互关\n二游孝月孝粥中\nod/cosplay/bjd/jiraikei\n其他属性见p2\n11.21开奖 需要🫙🐷💖转帖 https://t.co/UO4jRjcdv0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-14T03:12:45.000Z",
+        "description": "重度双相情感障碍患者 友跨 双性恋 爱我请给我买普瑞巴林… 我爱普瑞\n别人追求OD的欣快，我只想要和你一直黏在一起。@Usexrfi🚪52纯绿",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 66,
+                "start": 58,
+                "username": "Usexrfi"
+              }
+            ]
+          }
+        },
+        "id": "1757603703811371008",
+        "is_identity_verified": false,
+        "location": "普瑞药效里",
+        "most_recent_tweet_id": "2123565220245467549",
+        "name": "11",
+        "pinned_tweet_id": "2116552874851516581",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1757603703811371008/1775933700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043146436347613185/S_9YQ-s3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2415,
+          "following_count": 1176,
+          "like_count": 233,
+          "listed_count": 3,
+          "media_count": 295,
+          "tweet_count": 2726
+        },
+        "url": "",
+        "username": "11andpr89648964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-26T07:23:31.000Z",
+        "description": "别再封我了…od/cosplay/jiraikei 随缘更新 互动多",
+        "id": "2114618678717415424",
+        "is_identity_verified": false,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2123551105531715647",
+        "name": "Electric Ringo",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2114618678717415424/1793633468",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114619061711900672/wyg8JWsa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 53,
+          "following_count": 56,
+          "like_count": 28,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 47
+        },
+        "url": "",
+        "username": "ayanamiloveea",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

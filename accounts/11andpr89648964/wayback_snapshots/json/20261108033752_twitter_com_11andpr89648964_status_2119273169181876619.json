@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1757603703811371008",
+    "conversation_id": "2119050397214261566",
+    "created_at": "2026-11-08T03:37:52.000Z",
+    "display_text_range": [
+      16,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T04:37:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119273169181876619"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1837087195917590529",
+          "start": 0,
+          "username": "y6703109067045"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119273169181876619",
+    "in_reply_to_user_id": "1837087195917590529",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119272634194251912",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@y6703109067045 我其实还挺感谢她 不然我不可能意识到我之前那种行为"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1757603703811371008",
+        "conversation_id": "2119050397214261566",
+        "created_at": "2026-11-08T03:37:52.000Z",
+        "display_text_range": [
+          16,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T04:37:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119273169181876619"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1837087195917590529",
+              "start": 0,
+              "username": "y6703109067045"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119273169181876619",
+        "in_reply_to_user_id": "1837087195917590529",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119272634194251912",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@y6703109067045 我其实还挺感谢她 不然我不可能意识到我之前那种行为"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1837087195917590529",
+        "conversation_id": "2119050397214261566",
+        "created_at": "2026-11-08T03:35:44.000Z",
+        "display_text_range": [
+          17,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T04:35:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119272634194251912"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1757603703811371008",
+              "start": 0,
+              "username": "11andpr89648964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119272634194251912",
+        "in_reply_to_user_id": "1757603703811371008",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 11,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119272135084658767",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@11andpr89648964 哦哦哦，所以你这篇帖子这么写，肯定是谢谢你麻麻有先见之明，夸麻麻的对不对😋😋😋☺️"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-14T03:12:45.000Z",
+        "description": "重度双相情感障碍患者 友跨 双性恋 爱我请给我买普瑞巴林… 我爱普瑞\n别人追求OD的欣快，我只想要和你一直黏在一起。@Usexrfi🚪52纯绿",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 66,
+                "start": 58,
+                "username": "Usexrfi"
+              }
+            ]
+          }
+        },
+        "id": "1757603703811371008",
+        "is_identity_verified": false,
+        "location": "普瑞药效里",
+        "most_recent_tweet_id": "2119273169181876619",
+        "name": "11",
+        "pinned_tweet_id": "2116552874851516581",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1757603703811371008/1775933700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043146436347613185/S_9YQ-s3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2358,
+          "following_count": 1153,
+          "like_count": 225,
+          "listed_count": 1,
+          "media_count": 294,
+          "tweet_count": 2662
+        },
+        "url": "",
+        "username": "11andpr89648964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-20T11:11:50.000Z",
+        "description": "……",
+        "id": "1837087195917590529",
+        "is_identity_verified": false,
+        "location": "武汉打流的",
+        "most_recent_tweet_id": "2119272634194251912",
+        "name": "ysk，我想还钱给你",
+        "pinned_tweet_id": "2012393882714292610",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1837087195917590529/1772284092",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2027732494880227328/hDUdREMj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27,
+          "following_count": 18,
+          "like_count": 481,
+          "listed_count": 1,
+          "media_count": 25,
+          "tweet_count": 468
+        },
+        "url": "",
+        "username": "y6703109067045",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

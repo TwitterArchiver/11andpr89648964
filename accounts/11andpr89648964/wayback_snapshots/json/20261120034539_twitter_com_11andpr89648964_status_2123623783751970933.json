@@ -1,0 +1,370 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121858966506676224"
+      ],
+      "media_source_tweet_id": [
+        "2121858989491450299"
+      ]
+    },
+    "author_id": "1757603703811371008",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2123623783751970933",
+    "created_at": "2026-11-20T03:45:39.000Z",
+    "display_text_range": [
+      0,
+      127
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T04:45:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123623783751970933"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2121604291773583360",
+          "start": 3,
+          "username": "chuan_66123"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Y0Z1txnWDB",
+          "end": 127,
+          "expanded_url": "https://x.com/chuan_66123/status/2121858989491450299/photo/1",
+          "media_key": "3_2121858966506676224",
+          "start": 104,
+          "url": "https://t.co/Y0Z1txnWDB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123623783751970933",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2121858966506676224"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 25
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121858989491450299",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @chuan_66123: 哈喽呀我是川川我又重生了\n本账号为病み垢/雑多垢/🔪/💊\n互fo请私信！眼熟的会直接互fo\n回fo会查成分ww欢迎同类！！\n别举报我了我没钱买号了😿\n\n以上！很高兴认识你！ https://t.co/Y0Z1txnWDB"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3252,
+        "media_key": "3_2121858966506676224",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXJbfOoboAA8Jb2.jpg",
+        "width": 2442
+      },
+      {
+        "height": 1115,
+        "media_key": "3_2121858976782729217",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXJbf06bwAEyeTq.jpg",
+        "width": 1115
+      },
+      {
+        "height": 1035,
+        "media_key": "3_2121858983241916416",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXJbgM-bIAAOllg.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121858966506676224"
+          ],
+          "media_source_tweet_id": [
+            "2121858989491450299"
+          ]
+        },
+        "author_id": "1757603703811371008",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2123623783751970933",
+        "created_at": "2026-11-20T03:45:39.000Z",
+        "display_text_range": [
+          0,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T04:45:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123623783751970933"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2121604291773583360",
+              "start": 3,
+              "username": "chuan_66123"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Y0Z1txnWDB",
+              "end": 127,
+              "expanded_url": "https://x.com/chuan_66123/status/2121858989491450299/photo/1",
+              "media_key": "3_2121858966506676224",
+              "start": 104,
+              "url": "https://t.co/Y0Z1txnWDB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123623783751970933",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2121858966506676224"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 25
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121858989491450299",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @chuan_66123: 哈喽呀我是川川我又重生了\n本账号为病み垢/雑多垢/🔪/💊\n互fo请私信！眼熟的会直接互fo\n回fo会查成分ww欢迎同类！！\n别举报我了我没钱买号了😿\n\n以上！很高兴认识你！ https://t.co/Y0Z1txnWDB"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121858966506676224",
+            "3_2121858976782729217",
+            "3_2121858983241916416"
+          ]
+        },
+        "author_id": "2121604291773583360",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2121858989491450299",
+        "created_at": "2026-11-15T06:52:59.000Z",
+        "display_text_range": [
+          0,
+          86
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T07:52:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121858989491450299"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Y0Z1txnWDB",
+              "end": 110,
+              "expanded_url": "https://x.com/chuan_66123/status/2121858989491450299/photo/1",
+              "media_key": "3_2121858966506676224",
+              "start": 87,
+              "url": "https://t.co/Y0Z1txnWDB"
+            },
+            {
+              "display_url": "pic.x.com/Y0Z1txnWDB",
+              "end": 110,
+              "expanded_url": "https://x.com/chuan_66123/status/2121858989491450299/photo/2",
+              "media_key": "3_2121858976782729217",
+              "start": 87,
+              "url": "https://t.co/Y0Z1txnWDB"
+            },
+            {
+              "display_url": "pic.x.com/Y0Z1txnWDB",
+              "end": 110,
+              "expanded_url": "https://x.com/chuan_66123/status/2121858989491450299/photo/3",
+              "media_key": "3_2121858983241916416",
+              "start": 87,
+              "url": "https://t.co/Y0Z1txnWDB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121858989491450299",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2121858966506676224"
+          },
+          {
+            "media_key": "3_2121858976782729217"
+          },
+          {
+            "media_key": "3_2121858983241916416"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2225,
+          "like_count": 43,
+          "quote_count": 4,
+          "reply_count": 6,
+          "retweet_count": 25
+        },
+        "reply_settings": "everyone",
+        "text": "哈喽呀我是川川我又重生了\n本账号为病み垢/雑多垢/🔪/💊\n互fo请私信！眼熟的会直接互fo\n回fo会查成分ww欢迎同类！！\n别举报我了我没钱买号了😿\n\n以上！很高兴认识你！ https://t.co/Y0Z1txnWDB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-14T03:12:45.000Z",
+        "description": "重度双相情感障碍患者 友跨 双性恋 爱我请给我买普瑞巴林… 我爱普瑞\n别人追求OD的欣快，我只想要和你一直黏在一起。@Usexrfi🚪52纯绿",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 66,
+                "start": 58,
+                "username": "Usexrfi"
+              }
+            ]
+          }
+        },
+        "id": "1757603703811371008",
+        "is_identity_verified": false,
+        "location": "普瑞药效里",
+        "most_recent_tweet_id": "2123623783751970933",
+        "name": "11",
+        "pinned_tweet_id": "2116552874851516581",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1757603703811371008/1775933700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043146436347613185/S_9YQ-s3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2413,
+          "following_count": 1176,
+          "like_count": 236,
+          "listed_count": 3,
+          "media_count": 295,
+          "tweet_count": 2733
+        },
+        "url": "",
+        "username": "11andpr89648964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-14T14:05:11.000Z",
+        "description": "我是虚空薯条教主！/20↑/雑多垢/病み垢/よろしくぴ\n無言フォロー失礼しました!/直fo＝喜欢你\n🔪/💊/🚬/有女友 我们很相爱~\n背景是自设",
+        "id": "2121604291773583360",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123591566300434440",
+        "name": "虚空🍟教主4.0",
+        "pinned_tweet_id": "2121858989491450299",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2121604291773583360/1794665310",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122078248830156800/WlwqA3Yw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 102,
+          "following_count": 118,
+          "like_count": 257,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 145
+        },
+        "url": "",
+        "username": "chuan_66123",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

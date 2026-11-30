@@ -1,0 +1,254 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1757603703811371008",
+    "conversation_id": "2116656901928935710",
+    "created_at": "2026-10-31T22:21:45.000Z",
+    "display_text_range": [
+      0,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T23:21:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116656901928935710"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/11andpr8964896…",
+          "end": 56,
+          "expanded_url": "https://twitter.com/11andpr89648964/status/2116552874851516581",
+          "start": 33,
+          "url": "https://t.co/rSYQ953i0r"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116656901928935710",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116552874851516581",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "希望大家帮我转转 下面这条 转赞评抽一个5.2 3号晚上八点开奖 https://t.co/rSYQ953i0r"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2116552811072847872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV-BkVRaAAAjWHU.jpg",
+        "width": 1024
+      },
+      {
+        "duration_ms": 10805,
+        "height": 1280,
+        "media_key": "13_2116552810955460608",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2116552810955460608/img/gg1MrCCdMO_gXQZB.jpg",
+        "public_metrics": {
+          "view_count": 282
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116552810955460608/vid/avc1/320x568/IflINCJzKWETN82-.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116552810955460608/vid/avc1/480x852/aW6WkVTeS6FAEk3l.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116552810955460608/vid/avc1/720x1280/AaWBg75lDsDw89Hj.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2116552810955460608/pl/9Vvd5dXEK3nYa2vK.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1757603703811371008",
+        "conversation_id": "2116656901928935710",
+        "created_at": "2026-10-31T22:21:45.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T23:21:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116656901928935710"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/11andpr8964896…",
+              "end": 56,
+              "expanded_url": "https://twitter.com/11andpr89648964/status/2116552874851516581",
+              "start": 33,
+              "url": "https://t.co/rSYQ953i0r"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116656901928935710",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116552874851516581",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "希望大家帮我转转 下面这条 转赞评抽一个5.2 3号晚上八点开奖 https://t.co/rSYQ953i0r"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116552811072847872",
+            "13_2116552810955460608"
+          ]
+        },
+        "author_id": "1757603703811371008",
+        "conversation_id": "2116552874851516581",
+        "created_at": "2026-10-31T15:28:23.000Z",
+        "display_text_range": [
+          0,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T16:28:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116552874851516581"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mtJQvpZ0jE",
+              "end": 106,
+              "expanded_url": "https://x.com/11andpr89648964/status/2116552874851516581/video/1",
+              "media_key": "3_2116552811072847872",
+              "start": 83,
+              "url": "https://t.co/mtJQvpZ0jE"
+            },
+            {
+              "display_url": "pic.x.com/mtJQvpZ0jE",
+              "end": 106,
+              "expanded_url": "https://x.com/11andpr89648964/status/2116552874851516581/video/1",
+              "media_key": "13_2116552810955460608",
+              "start": 83,
+              "url": "https://t.co/mtJQvpZ0jE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116552874851516581",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116552811072847872"
+          },
+          {
+            "media_key": "13_2116552810955460608"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 518,
+          "like_count": 26,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "自介：这里是11 双相情感障碍患者 lgbt全友好 双性恋 最近闹经济危机 希望大家可以帮帮11… 大家可以找11聊天 随便说什么都可以 谢谢大家 祝你们天天开心！ https://t.co/mtJQvpZ0jE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-14T03:12:45.000Z",
+        "description": "重度双相情感障碍患者 友跨 顺女 爱我请给我买普瑞巴林… 我爱普瑞 普瑞爱我 最喜欢的动物是小鸡𖤐HAIL SATAN.666𖤐 🚪52纯绿",
+        "id": "1757603703811371008",
+        "is_identity_verified": false,
+        "location": "普瑞药效里",
+        "most_recent_tweet_id": "2116656901928935710",
+        "name": "11",
+        "pinned_tweet_id": "2116552874851516581",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1757603703811371008/1775933700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043146436347613185/S_9YQ-s3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2234,
+          "following_count": 1094,
+          "like_count": 219,
+          "listed_count": 1,
+          "media_count": 286,
+          "tweet_count": 2549
+        },
+        "url": "",
+        "username": "11andpr89648964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

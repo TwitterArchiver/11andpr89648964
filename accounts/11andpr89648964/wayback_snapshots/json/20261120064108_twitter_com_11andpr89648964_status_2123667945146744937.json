@@ -1,0 +1,260 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1757603703811371008",
+    "conversation_id": "2123493844616622445",
+    "created_at": "2026-11-20T06:41:08.000Z",
+    "display_text_range": [
+      11,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T07:41:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123667945146744937"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1588131445771419648",
+          "start": 0,
+          "username": "hhhovoquq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123667945146744937",
+    "in_reply_to_user_id": "1588131445771419648",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123493844616622445",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hhhovoquq 我是自己买的脱毛仪打的 不然来姨妈太难受了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2796,
+        "media_key": "3_2123493824030773249",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXgqYdgXEAEgIfM.jpg",
+        "width": 1290
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1757603703811371008",
+        "conversation_id": "2123493844616622445",
+        "created_at": "2026-11-20T06:41:08.000Z",
+        "display_text_range": [
+          11,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T07:41:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123667945146744937"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1588131445771419648",
+              "start": 0,
+              "username": "hhhovoquq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123667945146744937",
+        "in_reply_to_user_id": "1588131445771419648",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123493844616622445",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hhhovoquq 我是自己买的脱毛仪打的 不然来姨妈太难受了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123493824030773249"
+          ]
+        },
+        "author_id": "1588131445771419648",
+        "conversation_id": "2123493844616622445",
+        "created_at": "2026-11-19T19:09:19.000Z",
+        "display_text_range": [
+          0,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T20:09:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123493844616622445"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/d0WPHYphwa",
+              "end": 105,
+              "expanded_url": "https://x.com/hhhovoquq/status/2123493844616622445/photo/1",
+              "media_key": "3_2123493824030773249",
+              "start": 82,
+              "url": "https://t.co/d0WPHYphwa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123493844616622445",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123493824030773249"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 19385,
+          "like_count": 131,
+          "quote_count": 3,
+          "reply_count": 46,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "这大妈是不是疯了。个人xp和服美役有啥关系？抛开xp不谈一看就不知道b没有毛来姨妈有多爽😂张口闭口服美役 感觉这种女的才是现实看到一个男的就会贴上去的那种性缘脑哈 https://t.co/d0WPHYphwa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-14T03:12:45.000Z",
+        "description": "重度双相情感障碍患者 友跨 双性恋 爱我请给我买普瑞巴林… 我爱普瑞\n别人追求OD的欣快，我只想要和你一直黏在一起。@Usexrfi🚪52纯绿",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 66,
+                "start": 58,
+                "username": "Usexrfi"
+              }
+            ]
+          }
+        },
+        "id": "1757603703811371008",
+        "is_identity_verified": false,
+        "location": "普瑞药效里",
+        "most_recent_tweet_id": "2123667945146744937",
+        "name": "11",
+        "pinned_tweet_id": "2116552874851516581",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1757603703811371008/1775933700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043146436347613185/S_9YQ-s3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2415,
+          "following_count": 1177,
+          "like_count": 238,
+          "listed_count": 3,
+          "media_count": 295,
+          "tweet_count": 2735
+        },
+        "url": "",
+        "username": "11andpr89648964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-03T11:30:30.000Z",
+        "description": "不约不线下不是黄推 看眼缘随缘互关 🈶🚪不闲聊\n打王者金铲铲和lol请叫我/我的赛博日记本\n丢个提问箱https://t.co/WlNlfYfsss",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/oxowwhh",
+                "end": 74,
+                "expanded_url": "https://ngl.link/oxowwhh",
+                "start": 51,
+                "url": "https://t.co/WlNlfYfsss"
+              }
+            ]
+          }
+        },
+        "id": "1588131445771419648",
+        "is_identity_verified": false,
+        "location": "5km",
+        "most_recent_tweet_id": "2123543904880668712",
+        "name": "DlC",
+        "pinned_tweet_id": "2049967937952395517",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1588131445771419648/1782514514",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2070642389606191104/_SAFCRy8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4089,
+          "following_count": 248,
+          "like_count": 594,
+          "listed_count": 7,
+          "media_count": 36,
+          "tweet_count": 676
+        },
+        "url": "",
+        "username": "hhhovoquq",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

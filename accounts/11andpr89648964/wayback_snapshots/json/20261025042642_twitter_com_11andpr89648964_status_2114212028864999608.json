@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1757603703811371008",
+    "conversation_id": "2114170552781025790",
+    "created_at": "2026-10-25T04:26:42.000Z",
+    "display_text_range": [
+      16,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T05:26:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114212028864999608"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1694679423159836672",
+          "start": 0,
+          "username": "AsakawaTsubaki"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114212028864999608",
+    "in_reply_to_user_id": "1694679423159836672",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114170552781025790",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AsakawaTsubaki 爱你喵喵喵"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2114170541477371904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVcK5_daoAAB-11.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2114170541468954624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVcK5_baMAAkELX.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1757603703811371008",
+        "conversation_id": "2114170552781025790",
+        "created_at": "2026-10-25T04:26:42.000Z",
+        "display_text_range": [
+          16,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T05:26:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114212028864999608"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1694679423159836672",
+              "start": 0,
+              "username": "AsakawaTsubaki"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114212028864999608",
+        "in_reply_to_user_id": "1694679423159836672",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114170552781025790",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AsakawaTsubaki 爱你喵喵喵"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114170541477371904",
+            "3_2114170541468954624"
+          ]
+        },
+        "author_id": "1694679423159836672",
+        "conversation_id": "2114170552781025790",
+        "created_at": "2026-10-25T01:41:53.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T02:41:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114170552781025790"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 24,
+              "id": "1757603703811371008",
+              "start": 8,
+              "username": "11andpr89648964"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/JQPGNmphly",
+              "end": 74,
+              "expanded_url": "https://x.com/AsakawaTsubaki/status/2114170552781025790/photo/1",
+              "media_key": "3_2114170541477371904",
+              "start": 51,
+              "url": "https://t.co/JQPGNmphly"
+            },
+            {
+              "display_url": "pic.x.com/JQPGNmphly",
+              "end": 74,
+              "expanded_url": "https://x.com/AsakawaTsubaki/status/2114170552781025790/photo/1",
+              "media_key": "3_2114170541468954624",
+              "start": 51,
+              "url": "https://t.co/JQPGNmphly"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114170552781025790",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114170541477371904"
+          },
+          {
+            "media_key": "3_2114170541468954624"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 196,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "大感想来自11 @11andpr89648964 的烟和酸奶葡萄呀，你们都快去过这个可爱小女孩的🚪啊 https://t.co/JQPGNmphly"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-14T03:12:45.000Z",
+        "description": "重度双相情感障碍患者 友跨 顺女 爱我请给我买普瑞巴林… 我爱普瑞 普瑞爱我 最喜欢的动物是小鸡𖤐HAIL SATAN.666𖤐 🚪52纯绿",
+        "id": "1757603703811371008",
+        "is_identity_verified": false,
+        "location": "普瑞药效里",
+        "most_recent_tweet_id": "2114212028864999608",
+        "name": "11",
+        "pinned_tweet_id": "2102396462864937268",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1757603703811371008/1775933700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043146436347613185/S_9YQ-s3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2136,
+          "following_count": 1042,
+          "like_count": 215,
+          "listed_count": 1,
+          "media_count": 276,
+          "tweet_count": 2476
+        },
+        "url": "",
+        "username": "11andpr89648964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-24T11:54:02.000Z",
+        "description": "對不起，我只是在泥潭掙扎的可憐小孩\n无言直fo抱歉，查成分回fo。 我有点精日，下辈子希望是日本人\n❤️：@youo310",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 61,
+                "start": 53,
+                "username": "youo310"
+              }
+            ]
+          }
+        },
+        "id": "1694679423159836672",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114211171528282262",
+        "name": "浅な川椿",
+        "pinned_tweet_id": "2088566317968441582",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1694679423159836672/1792842215",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1700458848673484800/n9u9uMHj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 385,
+          "following_count": 230,
+          "like_count": 1849,
+          "listed_count": 0,
+          "media_count": 110,
+          "tweet_count": 1777
+        },
+        "url": "",
+        "username": "AsakawaTsubaki",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

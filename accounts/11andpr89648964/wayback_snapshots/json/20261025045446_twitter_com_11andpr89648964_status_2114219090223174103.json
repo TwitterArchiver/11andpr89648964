@@ -1,0 +1,254 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114219081201242112"
+      ]
+    },
+    "author_id": "1757603703811371008",
+    "conversation_id": "2113895337123631311",
+    "created_at": "2026-10-25T04:54:46.000Z",
+    "display_text_range": [
+      11,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T05:54:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114219090223174103"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2064420860421922816",
+          "start": 0,
+          "username": "JiangsuOD"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/wCGfqpNcJe",
+          "end": 39,
+          "expanded_url": "https://x.com/11andpr89648964/status/2114219090223174103/photo/1",
+          "media_key": "3_2114219081201242112",
+          "start": 16,
+          "url": "https://t.co/wCGfqpNcJe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114219090223174103",
+    "in_reply_to_user_id": "2064420860421922816",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2114219081201242112"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113895337123631311",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@JiangsuOD ohno https://t.co/wCGfqpNcJe"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2114219081201242112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVc3DYBaUAAel5v.jpg",
+        "width": 942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114219081201242112"
+          ]
+        },
+        "author_id": "1757603703811371008",
+        "conversation_id": "2113895337123631311",
+        "created_at": "2026-10-25T04:54:46.000Z",
+        "display_text_range": [
+          11,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T05:54:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114219090223174103"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2064420860421922816",
+              "start": 0,
+              "username": "JiangsuOD"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/wCGfqpNcJe",
+              "end": 39,
+              "expanded_url": "https://x.com/11andpr89648964/status/2114219090223174103/photo/1",
+              "media_key": "3_2114219081201242112",
+              "start": 16,
+              "url": "https://t.co/wCGfqpNcJe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114219090223174103",
+        "in_reply_to_user_id": "2064420860421922816",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2114219081201242112"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113895337123631311",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JiangsuOD ohno https://t.co/wCGfqpNcJe"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2064420860421922816",
+        "conversation_id": "2113895337123631311",
+        "created_at": "2026-10-24T07:28:17.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T08:28:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113895337123631311"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2113895337123631311",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 465,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "新的电报号是 XCMGRC 是的是那个神秘外国老头子账号"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-02-14T03:12:45.000Z",
+        "description": "重度双相情感障碍患者 友跨 顺女 爱我请给我买普瑞巴林… 我爱普瑞 普瑞爱我 最喜欢的动物是小鸡𖤐HAIL SATAN.666𖤐 🚪52纯绿",
+        "id": "1757603703811371008",
+        "is_identity_verified": false,
+        "location": "普瑞药效里",
+        "most_recent_tweet_id": "2114219090223174103",
+        "name": "11",
+        "pinned_tweet_id": "2102396462864937268",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1757603703811371008/1775933700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043146436347613185/S_9YQ-s3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2138,
+          "following_count": 1043,
+          "like_count": 215,
+          "listed_count": 1,
+          "media_count": 277,
+          "tweet_count": 2479
+        },
+        "url": "",
+        "username": "11andpr89648964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-09T18:55:53.000Z",
+        "description": "小麦是小麦（1161/pr/酸奶葡萄/iso/Allyl）\n诶呦我去我发现我的神秘 TG 被杜罗夫击杀了（被冻结了）",
+        "id": "2064420860421922816",
+        "is_identity_verified": false,
+        "location": "云龙湖巨人观浮尸",
+        "most_recent_tweet_id": "2113895337123631311",
+        "name": "小麦（pr/1161/iso/allyl/酸奶葡萄在售）",
+        "pinned_tweet_id": "2113309929536897063",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2064420860421922816/1782828583",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2064434295473831936/-S3RujVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 454,
+          "following_count": 110,
+          "like_count": 562,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 107
+        },
+        "url": "",
+        "username": "JiangsuOD",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
